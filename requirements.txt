@@ -1,0 +1,9 @@
+requests
+aiohttp
+websockets
+//pandas
+//numpy
+python-dotenv
+fastapi
+uvicorn
+confluent_kafka
